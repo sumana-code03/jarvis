@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+.venv/
+envjarvis/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
